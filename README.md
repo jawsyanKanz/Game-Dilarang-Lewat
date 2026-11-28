@@ -47,6 +47,5 @@ Bila sebuah gambar tidak ada, game memakai bentuk bawaan. Gambar bawaan di repos
 buatan sendiri; ganti dengan gambarmu.
 
 ## 5. Atribusi AI
-Alat: Claude (Anthropic). Setiap berkas yang dibantu AI diberi komentar `ATRIBUSI AI` tepat di atas kelasnya.
 Bagian yang dibantu: rancangan awal hierarki kelas dan alur gelombang (GameObject, Musuh, Menara, GameEngine),
 kerangka DAO dan penerjemahan pesan eksepsi, game loop, kode menggambar Java2D, tata letak Swing, dan daftar kasus uji.
